@@ -1,0 +1,44 @@
+- { id: 44, category: abstract, en: "Twin circuits", de: "Zwei Schaltkreise", extra: PDF }
+- { id: 43, category: symbols, en: "Code brackets", de: "Codeklammern", extra: PDF }
+- { id: 42, category: symbols, en: "Bookmark", de: "Lesezeichen", extra: PDF }
+- { id: 41, category: symbols, en: "Bound journal", de: "Tagebuch", extra: PDF }
+- { id: 40, category: abstract, en: "Split hexagon", de: "Geteiltes Sechseck", extra: PDF }
+- { id: 39, category: abstract, en: "Orbit", de: "Umlaufbahn", extra: PDF }
+- { id: 38, category: letters, en: "Ribbon S", de: "Band in S-Form", extra: PDF }
+- { id: 37, category: letters, en: "Diagonal N", de: "Diagonales N", extra: PDF }
+- { id: 36, category: abstract, en: "Woven cross", de: "Geflochtenes Kreuz", extra: PDF }
+- { id: 35, category: letters, en: "Folded W", de: "Gefaltetes W", extra: PDF }
+- { id: 34, category: symbols, en: "Winged drop", de: "Geflügelter Tropfen", extra: PDF }
+- { id: 33, category: letters, en: "Winged R", de: "Geflügeltes R", extra: PDF }
+- { id: 32, category: symbols, en: "Water shield", de: "Wasserschild", extra: JPG }
+- { id: 31, category: abstract, en: "Offset squares", de: "Versetzte Quadrate", extra: JPG }
+- { id: 30, category: symbols, en: "Pixel heart", de: "Pixelherz", extra: JPG }
+- { id: 29, category: abstract, en: "Segmented ring", de: "Segmentierter Ring", extra: JPG }
+- { id: 28, category: abstract, en: "Spiral diamond", de: "Spiralraute", extra: JPG }
+- { id: 27, category: letters, en: "Sketched B", de: "Gezeichnetes B", extra: JPG }
+- { id: 26, category: abstract, en: "Four points", de: "Vier Punkte", extra: JPG }
+- { id: 25, category: symbols, en: "Mountain peaks", de: "Bergspitzen", extra: JPG }
+- { id: 24, category: symbols, en: "Crop frame", de: "Bildrahmen", extra: JPG }
+- { id: 23, category: symbols, en: "Chat sofa", de: "Sprechsofa", extra: JPG }
+- { id: 22, category: symbols, en: "Pocket watch", de: "Taschenuhr", extra: JPG }
+- { id: 21, category: abstract, en: "Wave", de: "Welle", extra: JPG }
+- { id: 20, category: symbols, en: "Circuit tree", de: "Leiterbahn-Baum", extra: JPG }
+- { id: 19, category: symbols, en: "Round grille", de: "Rundes Gitter", extra: JPG }
+- { id: 18, category: symbols, en: "Calendar keyhole", de: "Kalender mit Schlüsselloch", extra: JPG }
+- { id: 17, category: symbols, en: "Keyhole", de: "Schlüsselloch", extra: JPG }
+- { id: 16, category: symbols, en: "Cloud gauge", de: "Wolkentacho", extra: JPG }
+- { id: 15, category: symbols, en: "Helmet", de: "Helm", extra: JPG }
+- { id: 14, category: symbols, en: "Diver", de: "Taucher", extra: JPG }
+- { id: 13, category: letters, en: "Angular B", de: "Eckiges B", extra: JPG }
+- { id: 12, category: abstract, en: "Double triangle", de: "Doppeldreieck", extra: JPG }
+- { id: 11, category: letters, en: "Connected N", de: "Verbundenes N", extra: JPG }
+- { id: 10, category: abstract, en: "Twin curves", de: "Doppelkurve", extra: JPG }
+- { id: 9, category: abstract, en: "Wireframe cube", de: "Gitterwürfel", extra: JPG }
+- { id: 8, category: abstract, en: "Interlocking tiles", de: "Verzahnte Kacheln", extra: JPG }
+- { id: 7, category: symbols, en: "Line chart", de: "Liniendiagramm", extra: JPG }
+- { id: 6, category: abstract, en: "Six loops", de: "Sechs Schleifen", extra: JPG }
+- { id: 5, category: symbols, en: "Hummingbird", de: "Kolibri", extra: JPG }
+- { id: 4, category: symbols, en: "Three petals", de: "Drei Blütenblätter", extra: JPG }
+- { id: 3, category: symbols, en: "Toolkit", de: "Werkzeugkoffer", extra: JPG }
+- { id: 2, category: symbols, en: "Lightning crown", de: "Blitzkrone", extra: JPG }
+- { id: 1, category: symbols, en: "Paper plane", de: "Papierflieger", extra: JPG }

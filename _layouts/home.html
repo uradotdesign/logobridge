@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% assign t = site.data.translations[page.lang] %}
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>{{ t.headline | escape }}<br>{{ t.second_line }}</h1>
+      <p>{{ t.intro }} <a tabindex="0" href="#license">{{ t.license_link }}</a></p>
+    </div>
+    <img src="{{ '/assets/img/shapes.svg' | relative_url }}" alt="" width="480" height="320" fetchpriority="high">
+  </div>
+</div>
+
+{% include logos.html %}
+{% include contact.html %}

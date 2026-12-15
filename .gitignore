@@ -1,5 +1,10 @@
-/_site
-.*
-!/.gitignore
-.sass-cache
-
+/_site/
+/.bundle/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+/vendor/
+.DS_Store
+.env
+.env.*
+!.env.example

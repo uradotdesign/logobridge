@@ -1,16 +1,13 @@
-<!DOCTYPE html>
-<html lang="en-US">
+<!doctype html>
+<html lang="{{ page.lang }}">
+  {% assign t = site.data.translations[page.lang] %}
   {% include head.html %}
-  <body class="fade-in">
-    <script>addBackToTop()</script>
+  <body id="top">
+    <a class="skip" href="#main" tabindex="0">{{ t.skip }}</a>
     {% include header.html %}
-    <div class="page-content">
-      <div class="wrapper">
-        {{ content }}
-      </div>
-    {% include logos.html %}
-    {% include contact.html %}
-    </div>
+    <main id="main">
+      {{ content }}
+    </main>
     {% include footer.html %}
   </body>
 </html>

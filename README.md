@@ -1,14 +1,25 @@
-## Logobridge
+# Logobridge
 
-Logobridge is a collection of unused logo proposals over the past months and years, which are getting dusty already with no one using them.
-Use them as a placeholder for your project or as a template for your upcoming logo.
+[Browse the logos](https://logobridge.co/) in English or German. The logos are public domain (CC0). Each ZIP includes an editable SVG, a PNG and a JPG or PDF.
 
-All logos are in the Public Domain, so you are free to do whatever you want with it (commercially as well).
-They are also created with Inkscape, which is Free & Open Source Software.
-It’s a great way to kick off your open source project when you need to gather something quickly.
+## Preview
 
-### Website
+Install Ruby and Bundler, then run these commands and open [localhost:4000](http://127.0.0.1:4000/).
 
-The website was designed to be as lightweight as possible and because of this it doesn't use JavaScript to work. The underlying technology used is Jekyll and there is no framework used. CSS is built from SCSS files and everything is contained to remove the need for 3rd party assets and unnecessary connections.
+```sh
+bundle install
+bundle exec jekyll serve
+```
 
-This project is maintained by Ura Design.
+Jekyll builds static HTML and CSS with local fonts and no JavaScript. Custom requests open the visitor’s email app.
+
+## Edit and check
+
+Edit copy in `_data/translations.yml`. To add a logo, add a row in `_data/logos.yml`, a 150 × 150 preview in `assets/img/<id>.png` and its matching `assets/logos/<id>.zip`.
+
+```sh
+bundle exec jekyll build --safe --strict_front_matter
+python3 tests/check_site.py
+```
+
+Maintained by Ura Design. [Site code](LICENSE) · [Overpass font](fonts/OFL.txt)
