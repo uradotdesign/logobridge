@@ -1,0 +1,17 @@
+<section class="faq" aria-labelledby="faq">
+  <h2 id="faq">{{ t.faq_title }}</h2>
+  <div class="questions">
+    {% for item in t.faq %}
+      <details>
+        <summary>
+          {{ item.question | escape }}
+          <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M9 16h14"/>
+            <path d="M16 9v14"/>
+          </svg>
+        </summary>
+        <p id="{{ item.id }}">{{ item.answer | escape }}</p>
+      </details>
+    {% endfor %}
+  </div>
+</section>

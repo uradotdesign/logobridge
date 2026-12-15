@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="#161611">
+  <defs>
+    <ellipse id="petal" cx="80" cy="42" rx="24" ry="38"/>
+    <pattern id="stripes" width="23" height="23" patternUnits="userSpaceOnUse" patternTransform="translate(240 80) rotate(35)">
+      <path d="M5 -1h13v25H5z"/>
+    </pattern>
+    <path id="leaf" d="M320 0a80 80 0 0 1 80 80 80 80 0 0 1-80-80"/>
+    <path id="spoke" d="M229 160h22v160h-22z"/>
+  </defs>
+  <use href="#petal"/>
+  <use href="#petal" transform="rotate(45 80 80)"/>
+  <use href="#petal" transform="rotate(90 80 80)"/>
+  <use href="#petal" transform="rotate(135 80 80)"/>
+  <use href="#petal" transform="rotate(180 80 80)"/>
+  <use href="#petal" transform="rotate(225 80 80)"/>
+  <use href="#petal" transform="rotate(270 80 80)"/>
+  <use href="#petal" transform="rotate(315 80 80)"/>
+  <circle cx="80" cy="80" r="19" fill="#ffda48"/>
+  <circle cx="240" cy="80" r="80" fill="url(#stripes)"/>
+  <use href="#leaf"/>
+  <use href="#leaf" transform="rotate(90 400 80)"/>
+  <use href="#leaf" transform="rotate(180 400 80)"/>
+  <use href="#leaf" transform="rotate(270 400 80)"/>
+  <path d="M0 160h80a80 80 0 0 1-80 80zm80 80a80 80 0 0 1 80-80v80zm0 0a80 80 0 0 1-80 80v-80zm0 0h80v80a80 80 0 0 1-80-80"/>
+  <use href="#spoke"/>
+  <use href="#spoke" transform="rotate(30 240 240)"/>
+  <use href="#spoke" transform="rotate(60 240 240)"/>
+  <use href="#spoke" transform="rotate(90 240 240)"/>
+  <use href="#spoke" transform="rotate(120 240 240)"/>
+  <use href="#spoke" transform="rotate(150 240 240)"/>
+  <path fill="none" stroke="#161611" stroke-width="16" d="M328 320v-80a72 72 0 0 1 144 0v80m-28 0v-80a44 44 0 0 0-88 0v80m28 0v-80a16 16 0 0 1 32 0v80"/>
+</svg>

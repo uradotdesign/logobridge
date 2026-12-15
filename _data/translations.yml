@@ -1,0 +1,94 @@
+en:
+  locale: en_US
+  home: /
+  alternate: /de/
+  other_lang: de
+  language: Deutsch
+  skip: Skip to content
+  skip_logos: Skip downloads
+  navigation: Main
+  collection: Collection
+  custom: Custom logo
+  headline: Plug & play
+  second_line: logos.
+  intro: Free, editable logos for personal and commercial projects.
+  license_link: No attribution required.
+  gallery: Logo library
+  filter: Filter logos
+  categories:
+    all: All
+    abstract: Abstract
+    letters: Letters
+    symbols: Symbols
+  download: Download
+  request: Need a custom logo?
+  brief: Tell us about your project, your audience and the style you have in mind. Include your budget (from $100 USD) and deadline.
+  action: Write an email
+  subject: Custom logo request
+  body: |-
+    Project name:
+    Audience and style:
+    Budget (USD):
+    Deadline:
+  clients: We’ve designed for Mozilla, the Tor Project and the Linux Foundation.
+  faq_title: Common questions
+  faq:
+    - id: license
+      question: How can I use the logos?
+      answer: The library is in the public domain under CC0. Use, change and share any logo, even commercially. You don’t need permission or credit. Others can use the same designs.
+    - id: formats
+      question: What’s in each ZIP?
+      answer: Each download includes an editable SVG and a PNG, plus a JPG or PDF. We created the logos in Inkscape.
+    - id: terms
+      question: How do custom projects work?
+      answer: Ura Design creates an exclusive logo for your project. Higher budgets allow for faster delivery. We offer a full refund if you’re unhappy with the result. Part of the proceeds supports Open Source Design.
+  made: Made by
+  top: Back to top
+  image_alt: Logobridge wordmark with a collection of geometric symbols
+de:
+  locale: de_DE
+  home: /de/
+  alternate: /
+  other_lang: en
+  language: English
+  skip: Zum Inhalt
+  skip_logos: Downloads überspringen
+  navigation: Hauptmenü
+  collection: Sammlung
+  custom: Eigenes Logo
+  headline: Logos, ganz
+  second_line: einfach.
+  intro: Kostenlose Logos zum Bearbeiten für private und kommerzielle Projekte.
+  license_link: Ohne Namensnennung.
+  gallery: Logosammlung
+  filter: Logos filtern
+  categories:
+    all: Alle
+    abstract: Abstrakt
+    letters: Buchstaben
+    symbols: Symbole
+  download: Herunterladen
+  request: Du brauchst ein eigenes Logo?
+  brief: Beschreibe dein Projekt, deine Zielgruppe und deinen Wunschstil. Nenne uns dein Budget (ab 100 US-Dollar) und deinen Zeitplan.
+  action: E-Mail schreiben
+  subject: Anfrage für ein eigenes Logo
+  body: |-
+    Projektname:
+    Zielgruppe und Stil:
+    Budget (USD):
+    Zeitplan:
+  clients: Zu unseren Kunden zählen Mozilla, das Tor Project und die Linux Foundation.
+  faq_title: Häufige Fragen
+  faq:
+    - id: license
+      question: Wie darf ich die Logos nutzen?
+      answer: Alle Logos der Sammlung sind gemeinfrei (CC0). Du darfst sie auch kommerziell nutzen, verändern und weitergeben. Du brauchst keine Erlaubnis und musst uns nicht nennen. Andere dürfen dieselben Logos verwenden.
+    - id: formats
+      question: Was enthält die ZIP-Datei?
+      answer: Jeder Download enthält eine bearbeitbare SVG-Datei und eine PNG-Datei sowie eine JPG- oder PDF-Datei. Wir haben die Logos mit Inkscape erstellt.
+    - id: terms
+      question: Wie läuft ein Auftrag ab?
+      answer: Ura Design entwirft ein exklusives Logo für dein Projekt. Ein höheres Budget ermöglicht eine schnellere Lieferung. Wenn du unzufrieden bist, bekommst du dein Geld zurück. Ein Teil der Einnahmen geht an Open Source Design.
+  made: Gestaltet von
+  top: Nach oben
+  image_alt: Logobridge-Schriftzug mit geometrischen Symbolen
